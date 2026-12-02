@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Donald Barbato - Photo Gallery -->
+<!-- Scales the 512px gallery_icon down to a 32dp action-bar logo -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:width="32dp"
+        android:height="32dp"
+        android:drawable="@drawable/gallery_icon" />
+</layer-list>

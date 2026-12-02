@@ -1,0 +1,22 @@
+<!-- Donald Barbato - Photo Gallery -->
+<resources>
+    <!-- App title (shown in the action bar and under the launcher icon) -->
+    <string name="app_name">Donald Barbato - Photo Gallery</string>
+
+    <!-- Splash screen -->
+    <string name="splash_name">Donald Barbato</string>
+    <string name="splash_title">My Photo Gallery</string>
+
+    <!-- Main screen -->
+    <string name="txt_tap_hint">Tap a thumbnail to view it larger</string>
+    <string name="desc_large_image">Enlarged view of the selected photo</string>
+    <string name="desc_app_logo">Photo Gallery app logo</string>
+
+    <!-- Photo captions -->
+    <string name="txt_tent_night">Tent Under the Stars</string>
+    <string name="txt_campfire">Evening Campfire</string>
+    <string name="txt_mountain_lake">Mountain Lake Canoes</string>
+    <string name="txt_forest_camp">Forest Campsite</string>
+    <string name="txt_sunset_ridge">Sunset Ridge Tent</string>
+    <string name="txt_forest_hammock">Forest Hammock</string>
+</resources>

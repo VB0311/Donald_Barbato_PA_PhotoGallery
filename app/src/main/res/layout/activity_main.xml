@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Donald Barbato - Photo Gallery -->
+<!-- activity_main.xml: enlarged image viewer on top, thumbnail grid below -->
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F2F4F5"
+    android:orientation="vertical"
+    tools:context=".MainActivity">
+
+    <!-- Enlarged view of the selected photo (shows the logo until a thumbnail is tapped) -->
+    <ImageView
+        android:id="@+id/imgLarge"
+        android:layout_width="match_parent"
+        android:layout_height="260dp"
+        android:background="#1C3C46"
+        android:contentDescription="@string/desc_large_image"
+        android:padding="4dp"
+        android:scaleType="fitCenter"
+        android:src="@drawable/gallery_icon" />
+
+    <!-- Caption for the enlarged photo (starts as a usage hint) -->
+    <TextView
+        android:id="@+id/txtLargeCaption"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#1C3C46"
+        android:paddingBottom="10dp"
+        android:paddingTop="6dp"
+        android:text="@string/txt_tap_hint"
+        android:textAlignment="center"
+        android:textColor="#FFD27A"
+        android:textSize="18sp"
+        android:textStyle="bold" />
+
+    <!-- Thumbnail grid: 6 photos in 3 columns -->
+    <GridView
+        android:id="@+id/imagesGrid"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:horizontalSpacing="4dp"
+        android:numColumns="3"
+        android:padding="6dp"
+        android:stretchMode="columnWidth"
+        android:verticalSpacing="4dp"
+        tools:listitem="@layout/row_item" />
+
+</LinearLayout>
